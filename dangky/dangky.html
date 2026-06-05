@@ -1,0 +1,242 @@
+
+<!-- Tác giả: Lâm Tuấn Hưng -->
+<!-- MSSV: B2303818 -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Đăng ký</title>
+
+    <!-- font awesome -->
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <!-- fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- favicon -->
+    <link
+      rel="icon"
+      type="image/vnd.microsoft.icon"
+      href="../asset/favicon/logo-12.ico"
+    />
+
+    <!-- CSS -->
+    <!-- <link rel="stylesheet" href="reset.css" />
+    <link rel="stylesheet" href="sanpham.css" /> -->
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="form.css">
+    <!-- <script src="script.js" defer></script> -->
+    <link rel="stylesheet" href="../modals.css">
+
+  </head>
+  <body>
+    <header class="header">
+        <div class="slogan"><p>Ở đây chúng tôi có chất lượng!!!</p></div>
+        <nav class="nav">
+            <ul class="nav-list">
+                <li class="nav-item#"><a href="../index.html"><div class="logo"></div></a></li>
+                <li class="nav-item">
+                    <a href="../sanpham/jersey.html" target="_self">Jerseys</a>
+                </li>
+                <li class="nav-item products">
+                    <a href="#">Products</a>
+                    <div class="mega-menu">
+                        <div class="mega-column">
+                            <h4>Mens</h4>
+                            <a href="../sanpham/teeman.html">T-Shirts</a>
+                            <a href="../sanpham/hoodieman.html">Hoodies & Sweatshirts</a>
+                            <a href="../sanpham/jacketman.html">Jackets</a>
+                            <a href="../sanpham/pantsman.html">Pants & Shorts</a>
+                        </div>
+                        <div class="mega-column">
+                            <h4>Womens</h4>
+                            <a href="../sanpham/teewoman.html">T-Shirts</a>
+                            <a href="../sanpham/hoodiewoman.html">Hoodies & Sweatshirts</a>
+                            <a href="../sanpham/jacketwomen.html">Jackets</a>
+                            <a href="../sanpham/pantswoman.html">Pants & Shorts</a>
+                        </div>
+                        <div class="mega-column">
+                            <h4>Accessories</h4>
+                            <a href="../sanpham/non.html">Headwears</a>
+                            <a href="../sanpham/giay.html">Footwears</a>
+                            <a href="../sanpham/chai.html">Bottles</a>
+                            <a href="../sanpham/vo.html">Socks</a>
+                            <a href="../sanpham/bong.html">Footballs</a>
+                        </div>
+                        <div class="mega-column">
+                            <h4>Collections</h4>
+                            <a href="../sanpham/stoneroses.html">STONE ROSES</a>
+                            <a href="../sanpham/dramacall.html">DRAMACALL</a>
+                            <a href="../sanpham/adidasorg.html">ADIDAS ORIGINAL</a>
+                        </div>
+                    </div>
+                </li>
+                <li class="nav-item">
+                    <a href="../gioithieu/gioithieu.html" target="_self">Giới thiệu</a>
+                    <ul class="sub-menu">
+                        <li class="sub-menu-item"><a href="../gioithieu/gioithieu.html" target="_self">Tổ chức sự kiện</a></li>
+                        <li class="sub-menu-item"><a href="../gioithieu/gioithieu.html" target="_self">Xem bóng đá offline</a></li>
+                        <li class="sub-menu-item"><a href="../gioithieu/gioithieu.html#lich-su-hinh-thanh" target="_self">Lịch sử hình thành</a></li>
+                    </ul>
+                </li>
+            </ul>        
+            <ul class="nav-list">
+                <li class="nav-item"><a href="../coupons.html" target="_self"><i class="fa-solid fa-ticket"></i> Mã giảm giá</a></li>
+                    <li class="nav-item"><a href="../giohang/giohang.html" target="_self"><i class="fa-solid fa-cart-shopping"></i> Giỏ hàng</a></li>
+                <li class="nav-item" id="userMenu">
+                    <a href="../dangky/dangky.html" target="_self">Đăng ký/Đăng nhập <i style="font-size: 24px;" class="fa-solid fa-circle-user"></i></a>
+                    <ul class="sub-menu">
+                        <li class="sub-menu-item"><a href="../dangky/dangky.html" target="_self">Đăng ký</a></li>
+                        <li class="sub-menu-item"><a href="../dangnhap/dangnhap.html" target="_self">Đăng nhập</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>  
+    </header>
+    <main>
+      <div class="container">
+        <h2>Đăng Ký</h2>
+        <form id="registerform" action="">
+          <div class="row">
+            <label for="username">Họ và Tên</label>
+            <input
+              type="text"
+              id="username"
+              name="username"
+              required
+              placeholder="Nhập họ và tên"
+              autocomplete="name"
+            />
+          </div>
+          <div class="row">
+            <label for="email">Email</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              required
+              placeholder="Nhập email"
+              autocomplete="email"
+            />
+            <span class="check" id="email-check"></span>
+          </div>
+          <div class="row">
+            <label for="password">Mật Khẩu</label>
+            <input
+              type="password"
+              id="password"
+              name="password"
+              required
+              placeholder="Nhập mật khẩu"
+            />
+          </div>
+          <div class="row">
+            <label for="confirm-password">Xác Nhận Mật Khẩu</label>
+            <input
+              type="password"
+              id="confirm-password"
+              name="confirm-password"
+              required
+              placeholder="Xác nhận mật khẩu"
+            />
+            <span class="check" id="confirm-error"></span>
+          </div>
+          <div class="row">
+            <label for="gender">Giới Tính</label>
+            <select id="gender" name="gender" required>
+              <option value="" disabled selected>Chọn giới tính</option>
+              <option value="male">Nam</option>
+              <option value="female">Nữ</option>
+              <option value="other">Khác</option>
+            </select>
+          </div>
+          <div class="row">
+            <label for="dob">Ngày Sinh</label>
+            <input type="date" id="dob" name="dob" required />
+          </div>
+          <button type="submit" class="submit-button">Đăng Ký</button>
+          <div id="message"></div>
+          <div class="row">
+            <p>Bạn đã có tài khoản?<a href="../dangnhap/dangnhap.html" class="to-login">Đăng Nhập</a></p>
+            <!-- Địa chỉ trang đăng nhập -->
+          </div>
+        </form>
+      </div>
+    </main>
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-columns">
+          <div class="footer-column-header">
+            <h2>VỀ CHÚNG TÔI</h2>
+          </div>
+          <div class="column-content">
+            <p>
+              Chuyên cung cấp các sản phẩm thể thao chính hãng với chất lượng
+              hàng đầu. Cam kết 100% sản phẩm authentic.
+            </p>
+            <div class="media-icon-container">
+              <a href="#" class="media-icon"
+                ><i class="fa-brands fa-facebook" style="margin-top: 10px"></i
+              ></a>
+              <a href="#" class="media-icon"
+                ><i class="fa-brands fa-shopify" style="margin-top: 10px"></i
+              ></a>
+              <a href="#" class="media-icon"
+                ><i
+                  class="fa-brands fa-square-twitter"
+                  style="margin-top: 10px"
+                ></i
+              ></a>
+              <a href="#" class="media-icon"
+                ><i class="fa-brands fa-instagram" style="margin-top: 10px"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-columns">
+          <div class="footer-column-header">
+            <h2>DANH MỤC</h2>
+          </div>
+          <div class="column-content">
+            <ul>
+                    <li><a href="#" onclick="openModal('return-policy'); return false;">Chính Sách Đổi Trả</a></li>
+                    <li><a href="#" onclick="openModal('shopping-guide'); return false;">Hướng Dẫn Mua Hàng</a></li>
+                    <li><a href="#" onclick="openModal('faq'); return false;">Câu Hỏi Thường Gặp</a></li>
+                    <li><a href="#" onclick="openModal('privacy'); return false;">Chính Sách Bảo Mật</a></li>
+                    <li><a href="#" onclick="openModal('terms'); return false;">Điều Khoản Sử Dụng</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-columns">
+          <div class="footer-column-header">
+            <h2>LIÊN HỆ</h2>
+          </div>
+          <div class="column-content">
+            <ul>
+              <li><i class="connect-icon fas fa-map-marker-alt"></i> Học Viện Kỹ quân sự, Hà Nội</li>
+              <li><i class="connect-icon fas fa-phone"></i> 123 456 789 (8:00 - 18:00)</li>
+              <li><i class="connect-icon fas fa-envelope"></i> watermangamer593@gmail.com</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script src="form.js"></script>
+      <script src="../modals.js"></script>
+</body>
+</html>
