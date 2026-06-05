@@ -1,0 +1,1717 @@
+
+<!-- Tác giả: Võ Hoài Thông -->
+<!-- MSSV: B2306587 -->
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trang chủ</title>
+
+    <!-- font awesome -->
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    
+    <!-- fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+
+    <!-- favicon -->
+    <link rel="icon" type="image/vnd.microsoft.icon" href="./asset/favivon/favicon.ico">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="reset.css"> <!-- Xóa bỏ các thuộc tính CSS mặc định của các thẻ HTMl -->
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="modals.css">
+</head>
+<body>
+
+
+    <!-- .page chứa toàn bộ nội dung trang web -->
+    <div class="page">
+        <!-- Phần Header: .header chứa slogan và thanh nav để link đến các trang còn lại -->
+        <header class="header">
+            <div class="slogan"><p>Ở đây chúng tôi có chất lượng!!!</p></div> <!-- slogan -->
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li class="nav-item#"><a href="./index.html"><div class="logo"></div></a></li>
+                    <!-- link đến trang chủ -->
+                    <li class="nav-item">
+                        <a href="/sanpham/jersey.html" target="_self">Jerseys</a>
+                        <!-- <ul class="sub-menu">
+                            <li class="sub-menu-item"><a href="./index.html" target="_self">Trang chủ FB</a></li>
+                            <li class="sub-menu-item"><a href="./index.html" target="_self">Shopee</a></li>
+                            <li class="sub-menu-item"><a href="./index.html" target="_self">Địa chỉ liên hệ</a></li>
+                            <li class="sub-menu-item"><a href="./index.html" target="_self">Đặt quảng cáo</a></li>
+                        </ul> -->
+                    </li>
+                    <!-- link đến trang sản phẩm -->
+                   <li class="nav-item products">
+    <a href="#">Products</a>
+
+    <!-- Mega Menu -->
+    <div class="mega-menu">
+
+        <div class="mega-column">
+            <h4>Mens</h4>
+            <a href="./sanpham/teeman.html">T-Shirts</a>
+            <a href="./sanpham/hoodieman.html">Hoodies & Sweatshirts</a>
+            <a href="./sanpham/jacketman.html">Jackets</a>
+            <a href="./sanpham/pantsman.html">Pants & Shorts</a>
+        </div>
+
+        <div class="mega-column">
+            <h4>Womens</h4>
+            <a href="./sanpham/teewoman.html">T-Shirts</a>
+            <a href="./sanpham/hoodiewoman.html">Hoodies & Sweatshirts</a>
+            <a href="./sanpham/jacketwomen.html">Jackets</a>
+            <a href="./sanpham/pantswoman.html">Pants & Shorts</a>
+        </div>
+
+        <div class="mega-column">
+            <h4>Accessories</h4>
+            <a href="./sanpham/non.html">Headwears</a>
+            <a href="./sanpham/giay.html">Footwears</a>
+            <a href="./sanpham/chai.html">Bottles</a>
+            <a href="./sanpham/vo.html">Socks</a>
+            <a href="./sanpham/bong.html">Footballs</a>
+        </div>
+
+         <div class="mega-column">
+            <h4>Collections</h4>
+            <a href="./sanpham/stoneroses.html">STONE ROSES</a>
+            <a href="./sanpham/dramacall.html">DRAMACALL</a>
+            <a href="./sanpham/adidasorg.html">ADIDAS ORIGINAL</a>
+        </div>
+    </div>
+</li>
+                    <!-- link đến trang giới thiệu -->
+                    <li class="nav-item">
+                        <a href="./gioithieu/gioithieu.html" target="_self">Giới thiệu</a>
+                        <ul class="sub-menu">
+                            <li class="sub-menu-item"><a href="./gioithieu/gioithieu.html" target="_self">Tổ chức sự kiện</a></li>
+                            <li class="sub-menu-item"><a href="./gioithieu/gioithieu.html" target="_self">Xem bóng đá offline</a></li>
+                            <li class="sub-menu-item"><a href="./gioithieu/gioithieu.html#lich-su-hinh-thanh" target="_self">Lịch sử hình thành</a></li>
+                        </ul>
+                    </li>
+                </ul>   
+                <ul class="nav-list">
+                    <!-- link đến trang giỏ hàng -->
+                    <li class="nav-item"><a href="./coupons.html" target="_self"><i class="fa-solid fa-ticket"></i> Mã giảm giá</a></li>
+                    <li class="nav-item"><a href="./giohang/giohang.html" target="_self"><i class="fa-solid fa-cart-shopping"></i> Giỏ hàng</a></li>
+                    <!-- link đến trang đăng ký và đăng nhập -->
+                   <li class="nav-item" id="userMenu">
+                        <a href="./dangky/dangky.html" target="_self">
+                            Đăng ký/Đăng nhập 
+                            <i style="font-size: 24px;" class="fa-solid fa-circle-user"></i>
+                        </a>
+                        <ul class="sub-menu">
+                            <li class="sub-menu-item">
+                                <a href="./dangky/dangky.html">Đăng ký</a>
+                            </li>
+                            <li class="sub-menu-item">
+                                <a href="./dangnhap/dangnhap.html">Đăng nhập</a>
+                            </li>
+                        </ul>
+                    </li>
+                </ul>
+            </nav>           
+        </header>
+        <!-- Phần Banner cùng cấp với .header, .main-container và .footer-->
+        <div class="banner-container">
+            <div class="banner-slider">
+                <div class="slide" style="background-image: url('./asset/banner/filters_quality\(70\).webp')"><p>LUNAR NEW YEAR SALE 70% OFF!!! <a href="./sanpham/sanphamgiamgia.html" target="_self">Mua ngay</a></p></div>
+                <div class="slide" style="background-image: url('./asset/banner/filters_quality\(70\)\ \(1\).webp')"><p>BỘ SƯU TẬP HÈ 2024 - 2025 <a href="./sanpham/stoneroses.html" target="_self">Mua ngay</a></p></div>
+                <div class="slide" style="background-image: url('./asset/banner/filters_quality\(70\)\ \(2\).webp')"><p>UY TÍN LÀM NÊN THƯƠNG HIỆU <a href="./sanpham/adidasorg.html" target="_self">Mua ngay</a></p></div>
+                <div class="slide" style="background-image: url('./asset/banner/filters_quality\(70\)\ \(3\).webp')"><p>TỰ TIN CHIẾN THẮNG <a href="./sanpham/dramacall.html" target="_self">Mua ngay</a></p></div>
+                <!-- <div class="slide" style="background-image: url('./asset/banner/filters_quality\(75\)\ \(4\).webp')"><p>ĐỒ THỂ THAO CHẤT LƯỢNG CAO <a href="./sanpham/sanpham.html" target="_self">Mua ngay</a></p></div> -->
+            </div>
+        </div>
+        <!-- Phần Main cùng cấp với .header, .banner-container và .footer, chứa 4 main con-->
+        <main class="main-container">
+            <!-- main con thứ 1 chứa giới thiệu các sản phẩm đang được sales-->
+            <!-- main con thứ 1 chứa giới thiệu các sản phẩm đang được sales-->
+<div class="main main-1">
+    <!-- header của main con thứ 1 -->
+    <div class="main-header">
+        <h1>DEAL HOT THIS SEASON 🤑🤑🤑</h1>
+        <a href="./sanpham/sanphamgiamgia.html" class="more">XEM TẤT CẢ</a>
+    </div>
+    <!-- Danh sách các sản phẩm -->
+    <div class="product">
+        <!-- Thẻ sản phẩm 1 -->
+        <div class="product-card" data-id="1067" onclick="window.location.href='./product-detail.html?id=1067'" style="cursor:pointer">
+            <div class="image-container">
+                <div class="product-image" style="background-image: url('/sanpham/MU_jerseys/pic_10/ao3.avif');">
+                    <div class="sale-percentage">-70%</div>
+                </div>
+                <div class="sub-image" style="background-image: url('/sanpham/MU_jerseys/pic_10/ao33.avif');">
+                    <div class="like-icon"><i class="fa-regular fa-heart"></i></div>
+                    <div class="sale-percentage">-70%</div>
+                </div>
+                <a class="buy-btn" href="./product-detail.html?id=1067">Mua ngay</a>
+            </div>
+            <div class="product-infor">
+                <p class="title">Manchester United 25/26 Home Long Sleeve Authentic Jersey</p>
+                <div class="price">
+                    <p class="old-price">3.109.000đ</p>
+                    <p class="new-price">932.700đ</p>
+                </div>
+            </div>
+        </div>
+        <!-- Thẻ sản phẩm 2 -->
+        <div class="product-card" data-id="1065" onclick="window.location.href='./product-detail.html?id=1065'" style="cursor:pointer">
+            <div class="image-container">
+                <div class="product-image" style="background-image: url('/sanpham/MU_jerseys/pic_8/ao1.avif');">
+                    <div class="sale-percentage">-70%</div>
+                </div>
+                <div class="sub-image" style="background-image: url('/sanpham/MU_jerseys/pic_8/ao11.avif');">
+                    <div class="like-icon"><i class="fa-regular fa-heart"></i></div>
+                    <div class="sale-percentage">-70%</div>
+                </div>
+                <a class="buy-btn" href="./product-detail.html?id=1065">Mua ngay</a>
+            </div>
+            <div class="product-infor">
+                <p class="title">Manchester United 25/26 Home Long Sleeve Authentic Jersey</p>
+                <div class="price">
+                    <p class="old-price">4.756.000đ</p>
+                    <p class="new-price">1.426.800đ</p>
+                </div>
+            </div>
+        </div>
+        <!-- Thẻ sản phẩm 3 -->
+        <div class="product-card" data-id="1066" onclick="window.location.href='./product-detail.html?id=1066'" style="cursor:pointer">
+            <div class="image-container">
+                <div class="product-image" style="background-image: url('/sanpham/MU_jerseys/pic_9/ao2.avif');">
+                    <div class="sale-percentage">-70%</div>
+                </div>
+                <div class="sub-image" style="background-image: url('/sanpham/MU_jerseys/pic_9/ao22.avif');">
+                    <div class="like-icon"><i class="fa-regular fa-heart"></i></div>
+                    <div class="sale-percentage">-70%</div>
+                </div>
+                <a class="buy-btn" href="./product-detail.html?id=1066">Mua ngay</a>
+            </div>
+            <div class="product-infor">
+                <p class="title">Manchester United 25/26 Home Authentic Jersey</p>
+                <div class="price">
+                    <p class="old-price">3.109.000đ</p>
+                    <p class="new-price">932.700đ</p>
+                </div>
+            </div>
+        </div>
+        <!-- Thẻ sản phẩm 4 -->
+        <div class="product-card" data-id="1068" onclick="window.location.href='./product-detail.html?id=1068'" style="cursor:pointer">
+            <div class="image-container">
+                <div class="product-image" style="background-image: url('/sanpham/MU_jerseys/pic_11/ao4.avif');">
+                    <div class="sale-percentage">-70%</div>
+                </div>
+                <div class="sub-image" style="background-image: url('/sanpham/MU_jerseys/pic_11/ao44.avif');">
+                    <div class="like-icon"><i class="fa-regular fa-heart"></i></div>
+                    <div class="sale-percentage">-70%</div>
+                </div>
+                <a class="buy-btn" href="./product-detail.html?id=1068">Mua ngay</a>
+            </div>
+            <div class="product-infor">
+                <p class="title">Manchester United 25/26 Home Authentic Jersey</p>
+                <div class="price">
+                    <p class="old-price">4.109.000đ</p>
+                    <p class="new-price">1.232.700đ</p>
+                </div>
+            </div>
+        </div>
+        <!-- Thẻ sản phẩm 5 -->
+        <div class="product-card" data-id="1010" onclick="window.location.href='./product-detail.html?id=1010'" style="cursor:pointer">
+            <div class="image-container">
+                <div class="product-image" style="background-image: url('/sanpham/T_shirts_polo/pic_75/ao111.avif');">
+                    <div class="sale-percentage">-66%</div>
+                </div>
+                <div class="sub-image" style="background-image: url('/sanpham/T_shirts_polo/pic_75/ao1111.avif');">
+                    <div class="like-icon"><i class="fa-regular fa-heart"></i></div>
+                    <div class="sale-percentage">-66%</div>
+                </div>
+                <a class="buy-btn" href="./product-detail.html?id=1010">Mua ngay</a>
+            </div>
+            <div class="product-infor">
+                <p class="title">Manchester United Womens Back Print T-Shirt Cream</p>
+                <div class="price">
+                    <p class="old-price">1.023.000đ</p>
+                    <p class="new-price">347.820đ</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+                </div>
+            </div>
+            <!-- Thẻ main con thứ 2, cùng cấp main con thứ 1, dùng để giới thiệu các sản phẩm bán chạy 2025 -->
+            <div class="main main-2">
+                <!-- Header của main con thứ 2 -->
+                <h1 class="top-seller-header">TOP COLLECTIONS 2025-2026🔥🔥🔥🔥</h1>
+                <!-- .top-seller-container chứa danh mục các sản phẩm bán chạy -->
+                <div class="top-seller-container">
+                    <div class="top-seller-card">
+                        <div class="top-seller-image" style="background-image: url(./asset/collections/filters_quality\(70\).webp);"></div>
+                        <div class="top-seller-infor">
+                            <div class="top-seller-title">DRAMA CALL</div>
+                            <a href="./sanpham/dramacall.html" class="more">XEM THÊM</a>
+
+                        </div>
+                    </div>
+                    <div class="top-seller-card">
+                        <div class="top-seller-image" style="background-image: url(./asset/collections/filters_quality\(70\)\ \(1\).webp);"></div>
+                        <div class="top-seller-infor">
+                            <div class="top-seller-title">ADIDAS ORIGINALS</div>
+                            <a href="./sanpham/adidasorg.html" class="more">XEM THÊM</a>
+
+                        </div>
+                    </div>
+                    <div class="top-seller-card">
+                        <div class="top-seller-image" style="background-image: url(./asset/collections/filters_quality\(70\)\ \(2\).webp);"></div>
+                        <div class="top-seller-infor">
+                            <div class="top-seller-title">STONE ROSES</div>
+                            <a href="./sanpham/stoneroses.html" class="more">XEM THÊM</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div style="clear: both; height: 150px;"></div>
+            <!-- main con thứ 3, giới thiệu bộ sưu tập mùa hè, cấu trúc tương tự main con thứ 1 -->
+            <div class="main main-3">
+                <div class="main-header">
+                    <h1>THỨ MÀ BẠN KHÔNG THỂ MUA Ở CÂU LẠC BỘ KHÁC 👹</h1>
+                    <!-- <div class="filter-container">
+                        <label for="">Lọc theo giá:</label>
+                        <select class="price-filter">
+                            <option value="all">Tất cả</option>
+                            <option value="under-100">Dưới 100.000đ</option>
+                            <option value="100-200">100.000đ - 200.000đ</option>
+                            <option value="above-200">Trên 200.000đ</option>
+                        </select>
+                    </div> -->
+
+                    <a href="./sanpham/jersey.html" class="more">XEM TẤT CẢ</a>
+                </div>
+                <div class="product">
+                    <div class="product-card" data-id="1067" onclick="window.location.href='./product-detail.html?id=1067'" style="cursor:pointer">
+            <div class="image-container">
+                <div class="product-image" style="background-image: url('/sanpham/MU_jerseys/pic_10/ao3.avif');">
+                    <div class="sale-percentage">-70%</div>
+                </div>
+                <div class="sub-image" style="background-image: url('/sanpham/MU_jerseys/pic_10/ao33.avif');">
+                    <div class="like-icon"><i class="fa-regular fa-heart"></i></div>
+                    <div class="sale-percentage">-70%</div>
+                </div>
+                <a class="buy-btn" href="./product-detail.html?id=1067">Mua ngay</a>
+            </div>
+            <div class="product-infor">
+                <p class="title">Manchester United 25/26 Home Long Sleeve Authentic Jersey</p>
+                <div class="price">
+                    <p class="old-price">3.109.000đ</p>
+                    <p class="new-price">932.700đ</p>
+                </div>
+            </div>
+        </div>
+                   <div class="product-card" data-id="1065" onclick="window.location.href='./product-detail.html?id=1065'" style="cursor:pointer">
+            <div class="image-container">
+                <div class="product-image" style="background-image: url('/sanpham/MU_jerseys/pic_8/ao1.avif');">
+                    <div class="sale-percentage">-70%</div>
+                </div>
+                <div class="sub-image" style="background-image: url('/sanpham/MU_jerseys/pic_8/ao11.avif');">
+                    <div class="like-icon"><i class="fa-regular fa-heart"></i></div>
+                    <div class="sale-percentage">-70%</div>
+                </div>
+                <a class="buy-btn" href="./product-detail.html?id=1065">Mua ngay</a>
+            </div>
+            <div class="product-infor">
+                <p class="title">Manchester United 25/26 Home Long Sleeve Authentic Jersey</p>
+                <div class="price">
+                    <p class="old-price">4.756.000đ</p>
+                    <p class="new-price">1.426.800đ</p>
+                </div>
+            </div>
+        </div>
+        <!-- Thẻ sản phẩm 3 -->
+        <div class="product-card" data-id="1066" onclick="window.location.href='./product-detail.html?id=1066'" style="cursor:pointer">
+            <div class="image-container">
+                <div class="product-image" style="background-image: url('/sanpham/MU_jerseys/pic_9/ao2.avif');">
+                    <div class="sale-percentage">-70%</div>
+                </div>
+                <div class="sub-image" style="background-image: url('/sanpham/MU_jerseys/pic_9/ao22.avif');">
+                    <div class="like-icon"><i class="fa-regular fa-heart"></i></div>
+                    <div class="sale-percentage">-70%</div>
+                </div>
+                <a class="buy-btn" href="./product-detail.html?id=1066">Mua ngay</a>
+            </div>
+            <div class="product-infor">
+                <p class="title">Manchester United 25/26 Home Authentic Jersey</p>
+                <div class="price">
+                    <p class="old-price">3.109.000đ</p>
+                    <p class="new-price">932.700đ</p>
+                </div>
+            </div>
+        </div>
+        <!-- Thẻ sản phẩm 4 -->
+        <div class="product-card" data-id="1068" onclick="window.location.href='./product-detail.html?id=1068'" style="cursor:pointer">
+            <div class="image-container">
+                <div class="product-image" style="background-image: url('/sanpham/MU_jerseys/pic_11/ao4.avif');">
+                    <div class="sale-percentage">-70%</div>
+                </div>
+                <div class="sub-image" style="background-image: url('/sanpham/MU_jerseys/pic_11/ao44.avif');">
+                    <div class="like-icon"><i class="fa-regular fa-heart"></i></div>
+                    <div class="sale-percentage">-70%</div>
+                </div>
+                <a class="buy-btn" href="./product-detail.html?id=1068">Mua ngay</a>
+            </div>
+            <div class="product-infor">
+                <p class="title">Manchester United 25/26 Home Authentic Jersey</p>
+                <div class="price">
+                    <p class="old-price">4.109.000đ</p>
+                    <p class="new-price">1.232.700đ</p>
+                </div>
+            </div>
+        </div>
+                    <div class="product-card" data-id="1069" onclick="window.location.href='./product-detail.html?id=1069'" style="cursor:pointer">
+            <div class="image-container">
+                <div class="product-image" style="background-image: url('/sanpham/MU_jerseys/pic_12/ao5.avif');">
+                    <!-- <div class="sale-percentage">-50%</div> -->
+                </div>
+                <div class="sub-image" style="background-image: url('/sanpham/MU_jerseys/pic_12/ao55.avif');">
+                    <div class="like-icon"><i class="fa-regular fa-heart"></i></div>
+                    <!-- <div class="sale-percentage">-50%</div> -->
+                </div>
+                <a class="buy-btn" href="./product-detail.html?id=1069">Mua ngay</a>
+            </div>
+            <div class="product-infor">
+                <p class="title">Manchester United 25/26 Home Jersey with Amad 16 EPL Printing & Badge</p>
+                <div class="price">
+                                    <p class="price-org">4.207.000đ</p>
+                                    
+                                    <!-- <p class="new-price">800.000đ</p> -->
+                                </div>
+            </div>
+        </div>
+                    
+                </div>
+            </div>
+            <!-- main con thứ 4 — Đánh giá khách hàng -->
+            <div class="main main-4" id="reviewSection">
+                <div class="review-section-header">
+                    <div>
+                        <h1 class="top-seller-header" style="margin-bottom:6px">ĐÁNH GIÁ TỪ KHÁCH HÀNG ⭐</h1>
+                        <p style="color:#888;font-size:14px;font-family:'Open Sans',sans-serif">Ý kiến thật từ những người đã mua hàng tại ShopMU</p>
+                    </div>
+                    <button class="review-write-btn" id="openReviewFormBtn" onclick="openReviewForm()">
+                        <i class="fa-solid fa-pen-to-square"></i> Viết đánh giá
+                    </button>
+                </div>
+
+                <!-- Stats bar -->
+                <div class="review-stats-bar" id="reviewStatsBar">
+                    <div class="review-avg-score">
+                        <div class="review-big-score" id="reviewAvgNum">—</div>
+                        <div class="review-stars-display" id="reviewAvgStars"></div>
+                        <div style="font-size:12px;color:#999;margin-top:4px" id="reviewTotalCount">0 đánh giá</div>
+                    </div>
+                    <div class="review-bar-list" id="reviewBarList"></div>
+                </div>
+
+                <!-- Danh sách review -->
+                <div class="review-list" id="reviewList">
+                    <div style="text-align:center;padding:40px;color:#aaa;font-size:14px">
+                        <span class="review-spinner"></span> Đang tải đánh giá...
+                    </div>
+                </div>
+            </div>
+
+            <!-- MODAL VIẾT ĐÁNH GIÁ -->
+            <div class="review-modal-overlay" id="reviewModal">
+                <div class="review-modal">
+                    <div class="review-modal-header">
+                        <h3 id="reviewModalTitle">Viết đánh giá của bạn</h3>
+                        <button class="review-modal-close" onclick="closeReviewForm()">
+                            <i class="fa-solid fa-xmark"></i>
+                        </button>
+                    </div>
+                    <div class="review-modal-body">
+                        <div class="review-form-group">
+                            <label>Sản phẩm đã mua *</label>
+                            <select id="reviewProductId" class="review-select">
+                                <option value="">-- Chọn sản phẩm --</option>
+                            </select>
+                        </div>
+                        <div class="review-form-group">
+                            <label>Đánh giá của bạn *</label>
+                            <div class="star-picker" id="starPicker">
+                                <i class="fa-regular fa-star" data-val="1"></i>
+                                <i class="fa-regular fa-star" data-val="2"></i>
+                                <i class="fa-regular fa-star" data-val="3"></i>
+                                <i class="fa-regular fa-star" data-val="4"></i>
+                                <i class="fa-regular fa-star" data-val="5"></i>
+                            </div>
+                            <span class="star-label" id="starLabel">Chưa chọn</span>
+                        </div>
+                        <div class="review-form-group">
+                            <label>Nội dung đánh giá *</label>
+                            <textarea id="reviewContent" class="review-textarea"
+                                placeholder="Chia sẻ trải nghiệm của bạn về sản phẩm này..." maxlength="500"></textarea>
+                            <div style="text-align:right;font-size:11px;color:#bbb;margin-top:4px">
+                                <span id="reviewCharCount">0</span>/500
+                            </div>
+                        </div>
+                        <div class="review-form-group">
+                            <label>Ảnh sản phẩm (tùy chọn)</label>
+                            <input type="file" id="reviewImage" class="review-file-input" accept="image/jpeg,image/png,image/webp">
+                            <div class="review-image-preview" id="reviewImagePreview" style="display:none">
+                                <img id="reviewImagePreviewImg" src="" alt="Ảnh sản phẩm đã chọn">
+                                <button type="button" class="review-remove-image-btn" onclick="clearReviewImage()">Xóa</button>
+                            </div>
+                            <small class="review-file-help">Hỗ trợ JPG, PNG, WEBP. Tối đa 5MB.</small>
+                        </div>
+                    </div>
+                    <div class="review-modal-footer">
+                        <button class="review-cancel-btn" onclick="closeReviewForm()">Huỷ</button>
+                        <button class="review-submit-btn" id="reviewSubmitBtn" onclick="submitReview()">
+                            <i class="fa-solid fa-paper-plane"></i> Gửi đánh giá
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <style>
+            /* ===== REVIEW SECTION ===== */
+            .review-section-header {
+                display: flex;
+                align-items: flex-start;
+                justify-content: space-between;
+                margin-bottom: 28px;
+                flex-wrap: wrap;
+                gap: 12px;
+            }
+
+            .review-write-btn {
+                display: inline-flex;
+                align-items: center;
+                gap: 8px;
+                padding: 10px 20px;
+                background: #1a1d26;
+                color: #fff;
+                border: none;
+                border-radius: 8px;
+                font-size: 13px;
+                font-weight: 700;
+                font-family: 'Montserrat', sans-serif;
+                cursor: pointer;
+                transition: background 0.2s, transform 0.15s;
+                letter-spacing: 0.3px;
+                flex-shrink: 0;
+            }
+
+            .review-write-btn:hover { background: #333; transform: translateY(-1px); }
+
+            /* Stats bar */
+            .review-stats-bar {
+                display: flex;
+                align-items: center;
+                gap: 40px;
+                background: #f8f8f8;
+                border-radius: 14px;
+                padding: 20px 28px;
+                margin-bottom: 28px;
+            }
+
+            .review-avg-score { text-align: center; flex-shrink: 0; }
+
+            .review-big-score {
+                font-family: 'Montserrat', sans-serif;
+                font-size: 48px;
+                font-weight: 800;
+                line-height: 1;
+                color: #1a1d26;
+            }
+
+            .review-stars-display { display: flex; gap: 3px; justify-content: center; margin-top: 6px; }
+            .review-stars-display i { color: #f4a61e; font-size: 16px; }
+
+            .review-bar-list { flex: 1; display: flex; flex-direction: column; gap: 6px; }
+
+            .review-bar-row {
+                display: flex;
+                align-items: center;
+                gap: 10px;
+                font-size: 12px;
+                color: #666;
+            }
+
+            .review-bar-row .star-num {
+                width: 14px;
+                text-align: right;
+                font-weight: 700;
+                color: #1a1d26;
+                flex-shrink: 0;
+            }
+
+            .review-bar-track {
+                flex: 1;
+                height: 8px;
+                background: #e0e0e0;
+                border-radius: 99px;
+                overflow: hidden;
+            }
+
+            .review-bar-fill {
+                height: 100%;
+                background: #f4a61e;
+                border-radius: 99px;
+                transition: width 0.6s ease;
+            }
+
+            .review-bar-count { width: 28px; color: #aaa; font-size: 11px; }
+
+            /* Review cards */
+            .review-list {
+                display: grid;
+                grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+                gap: 18px;
+            }
+
+            .review-card {
+                background: #fff;
+                border: 1px solid #f0f0f0;
+                border-radius: 14px;
+                padding: 18px 20px;
+                box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+                transition: box-shadow 0.2s;
+            }
+
+            .review-card:hover { box-shadow: 0 6px 20px rgba(0,0,0,0.09); }
+
+            .review-card-actions {
+                display: flex;
+                justify-content: flex-end;
+                margin-top: 12px;
+            }
+
+            .review-edit-btn {
+                display: inline-flex;
+                align-items: center;
+                gap: 6px;
+                padding: 7px 12px;
+                border: 1px solid #e5e5e5;
+                border-radius: 8px;
+                background: #fff;
+                color: #333;
+                font-size: 12px;
+                font-weight: 700;
+                font-family: 'Montserrat', sans-serif;
+                cursor: pointer;
+            }
+
+            .review-edit-btn:hover { background: #f7f7f7; }
+
+            .review-card-header {
+                display: flex;
+                align-items: center;
+                gap: 12px;
+                margin-bottom: 10px;
+            }
+
+            .review-avatar {
+                width: 38px;
+                height: 38px;
+                border-radius: 50%;
+                background: linear-gradient(135deg, #6c63ff, #00d4aa);
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                font-size: 15px;
+                font-weight: 700;
+                color: #fff;
+                flex-shrink: 0;
+            }
+
+            .review-meta { flex: 1; min-width: 0; }
+
+            .review-meta .rname {
+                font-weight: 700;
+                font-size: 14px;
+                font-family: 'Montserrat', sans-serif;
+            }
+
+            .review-meta .rproduct {
+                font-size: 11px;
+                color: #999;
+                white-space: nowrap;
+                overflow: hidden;
+                text-overflow: ellipsis;
+                margin-top: 1px;
+            }
+
+            .review-stars { display: flex; gap: 2px; flex-shrink: 0; }
+            .review-stars i { color: #f4a61e; font-size: 13px; }
+            .review-stars i.empty { color: #ddd; }
+
+            .review-content {
+                font-size: 13px;
+                color: #444;
+                line-height: 1.65;
+                margin-bottom: 10px;
+                font-family: 'Open Sans', sans-serif;
+            }
+
+            .review-date {
+                font-size: 11px;
+                color: #bbb;
+                margin-bottom: 10px;
+            }
+
+            /* Shop reply */
+            .review-reply {
+                background: #f7f8ff;
+                border-left: 3px solid #6c63ff;
+                border-radius: 0 8px 8px 0;
+                padding: 10px 14px;
+                margin-top: 8px;
+            }
+
+            .review-reply .reply-label {
+                font-size: 11px;
+                font-weight: 700;
+                color: #6c63ff;
+                letter-spacing: 0.5px;
+                margin-bottom: 4px;
+                display: flex;
+                align-items: center;
+                gap: 5px;
+            }
+
+            .review-reply .reply-text {
+                font-size: 13px;
+                color: #555;
+                line-height: 1.55;
+                font-family: 'Open Sans', sans-serif;
+            }
+
+            /* Spinner */
+            .review-spinner {
+                display: inline-block;
+                width: 16px;
+                height: 16px;
+                border: 2px solid #eee;
+                border-top-color: #888;
+                border-radius: 50%;
+                animation: rspin 0.7s linear infinite;
+                vertical-align: middle;
+                margin-right: 6px;
+            }
+
+            @keyframes rspin { to { transform: rotate(360deg); } }
+
+            /* ===== MODAL ===== */
+            .review-modal-overlay {
+                position: fixed;
+                inset: 0;
+                background: rgba(0,0,0,0.55);
+                backdrop-filter: blur(4px);
+                z-index: 9000;
+                display: none;
+                align-items: center;
+                justify-content: center;
+                padding: 16px;
+                overflow: hidden;
+            }
+
+            .review-modal-overlay.open { display: flex; }
+
+            .review-modal {
+                background: #fff;
+                border-radius: 18px;
+                box-sizing: border-box;
+                width: min(500px, calc(100vw - 32px));
+                max-width: 500px;
+                max-height: 90vh;
+                overflow-x: hidden;
+                overflow-y: auto;
+                animation: rmDrop 0.22s ease;
+                box-shadow: 0 24px 64px rgba(0,0,0,0.25);
+            }
+
+            @keyframes rmDrop {
+                from { opacity: 0; transform: translateY(16px); }
+                to   { opacity: 1; transform: translateY(0); }
+            }
+
+            .review-modal-header {
+                padding: 20px 22px 16px;
+                border-bottom: 1px solid #f0f0f0;
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+            }
+
+            .review-modal-header h3 {
+                font-family: 'Montserrat', sans-serif;
+                font-size: 16px;
+                font-weight: 800;
+                text-transform: uppercase;
+                letter-spacing: -0.3px;
+            }
+
+            .review-modal-close {
+                width: 30px; height: 30px;
+                border-radius: 8px;
+                background: #f5f5f5;
+                border: none;
+                cursor: pointer;
+                display: flex; align-items: center; justify-content: center;
+                font-size: 14px;
+                color: #666;
+                transition: background 0.2s;
+            }
+
+            .review-modal-close:hover { background: #ffe0e0; color: #e05; }
+
+            .review-modal-body { padding: 20px 22px; }
+            .review-modal-footer {
+                padding: 14px 22px;
+                border-top: 1px solid #f0f0f0;
+                display: flex;
+                gap: 10px;
+                justify-content: flex-end;
+                flex-wrap: wrap;
+            }
+
+            .review-form-group {
+                display: flex;
+                flex-direction: column;
+                gap: 6px;
+                margin-bottom: 16px;
+            }
+
+            .review-form-group label {
+                font-size: 12px;
+                font-weight: 700;
+                color: #555;
+                letter-spacing: 0.3px;
+                font-family: 'Montserrat', sans-serif;
+            }
+
+            .review-select, .review-textarea {
+                background: #f8f8f8;
+                border: 1.5px solid #e8e8e8;
+                border-radius: 8px;
+                padding: 10px 14px;
+                font-size: 13px;
+                font-family: 'Open Sans', sans-serif;
+                color: #333;
+                outline: none;
+                transition: border-color 0.2s;
+                width: 100%;
+                max-width: 100%;
+                box-sizing: border-box;
+            }
+
+            .review-select:focus, .review-textarea:focus { border-color: #6c63ff; }
+            .review-textarea { resize: vertical; min-height: 100px; }
+
+            .review-file-input {
+                width: 100%;
+                max-width: 100%;
+                box-sizing: border-box;
+                font-size: 13px;
+                color: #555;
+                font-family: 'Open Sans', sans-serif;
+            }
+
+            .review-file-help {
+                color: #999;
+                font-size: 11px;
+                font-family: 'Open Sans', sans-serif;
+            }
+
+            .review-image-preview {
+                align-items: center;
+                gap: 12px;
+                margin-top: 8px;
+            }
+
+            .review-image-preview img {
+                width: 80px;
+                height: 80px;
+                object-fit: cover;
+                border-radius: 10px;
+                border: 1px solid #e8e8e8;
+            }
+
+            .review-remove-image-btn {
+                padding: 8px 14px;
+                border: none;
+                border-radius: 8px;
+                background: #f5f5f5;
+                color: #666;
+                cursor: pointer;
+                font-family: 'Montserrat', sans-serif;
+                font-size: 12px;
+                font-weight: 700;
+            }
+
+            .review-remove-image-btn:hover { background: #ffe0e0; color: #e05; }
+
+            .review-attached-image {
+                display: block;
+                max-width: 300px;
+                width: 100%;
+                height: auto;
+                margin-top: 12px;
+                border-radius: 10px;
+                border: 1px solid #eee;
+            }
+
+            /* Star picker */
+            .star-picker {
+                display: flex;
+                gap: 6px;
+                cursor: pointer;
+            }
+
+            .star-picker i {
+                font-size: 26px;
+                color: #ddd;
+                transition: color 0.15s, transform 0.1s;
+            }
+
+            .star-picker i:hover,
+            .star-picker i.active { color: #f4a61e; transform: scale(1.1); }
+
+            .star-label {
+                font-size: 12px;
+                color: #999;
+                margin-top: 4px;
+                font-family: 'Open Sans', sans-serif;
+            }
+
+            .review-cancel-btn {
+                padding: 9px 18px;
+                border-radius: 8px;
+                background: #f5f5f5;
+                border: none;
+                font-size: 13px;
+                font-weight: 600;
+                color: #666;
+                cursor: pointer;
+                font-family: 'Montserrat', sans-serif;
+                transition: background 0.2s;
+            }
+
+            .review-cancel-btn:hover { background: #ebebeb; }
+
+            .review-submit-btn {
+                display: inline-flex;
+                align-items: center;
+                justify-content: center;
+                gap: 6px;
+                padding: 9px 20px;
+                background: #1a1d26;
+                color: #fff;
+                border: none;
+                border-radius: 8px;
+                font-size: 13px;
+                font-weight: 700;
+                font-family: 'Montserrat', sans-serif;
+                cursor: pointer;
+                transition: background 0.2s;
+                white-space: nowrap;
+            }
+
+            .review-submit-btn:hover { background: #333; }
+
+            /* Toast nhỏ */
+            .r-toast {
+                position: fixed;
+                bottom: 24px;
+                right: 24px;
+                background: #1a1d26;
+                color: #fff;
+                padding: 12px 20px;
+                border-radius: 10px;
+                font-size: 13px;
+                font-weight: 600;
+                z-index: 9999;
+                display: flex;
+                align-items: center;
+                gap: 8px;
+                box-shadow: 0 8px 24px rgba(0,0,0,0.3);
+                animation: rToast 0.3s ease;
+            }
+
+            @keyframes rToast {
+                from { opacity: 0; transform: translateX(20px); }
+                to   { opacity: 1; transform: translateX(0); }
+            }
+
+            .r-toast.success { border-left: 3px solid #00d4aa; }
+            .r-toast.error   { border-left: 3px solid #ff6b6b; }
+            .r-toast.success i { color: #00d4aa; }
+            .r-toast.error   i { color: #ff6b6b; }
+
+            @media (max-width: 768px) {
+                .review-stats-bar { flex-direction: column; gap: 16px; }
+                .review-list { grid-template-columns: 1fr; }
+                .review-section-header { flex-direction: column; }
+                .review-modal-overlay { padding: 8px; }
+                .review-modal {
+                    width: calc(100vw - 16px);
+                    max-height: calc(100vh - 16px);
+                    border-radius: 14px;
+                }
+                .review-modal-header,
+                .review-modal-body,
+                .review-modal-footer {
+                    padding-left: 18px;
+                    padding-right: 18px;
+                }
+                .review-modal-footer {
+                    justify-content: stretch;
+                }
+                .review-cancel-btn,
+                .review-submit-btn {
+                    flex: 1 1 120px;
+                }
+            }
+            </style>
+
+            <script>
+            // ================================================================
+            //  REVIEWS — Frontend logic (index.html)
+            // ================================================================
+            const REVIEW_API = "http://localhost:8888";
+            let selectedRating = 0;
+            let reviewImageFile = null;
+            let allReviews = [];
+            let editingReview = null;
+            let removeReviewImage = false;
+
+            // ---- Load reviews ----
+            function loadReviews() {
+                fetch(`${REVIEW_API}/reviews`)
+                    .then(r => r.json())
+                    .then(data => {
+                        allReviews = Array.isArray(data) ? data : [];
+                        renderStatsBar(allReviews);
+                        renderReviewList(allReviews);
+                    })
+                    .catch(() => {
+                        document.getElementById("reviewList").innerHTML =
+                            `<div style="text-align:center;padding:40px;color:#aaa;font-size:14px">Không thể tải đánh giá. Vui lòng thử lại sau.</div>`;
+                    });
+            }
+
+            function renderStatsBar(reviews) {
+                const total = reviews.length;
+                const avg = total > 0
+                    ? (reviews.reduce((s, r) => s + r.Rating, 0) / total)
+                    : 0;
+
+                document.getElementById("reviewAvgNum").textContent = avg > 0 ? avg.toFixed(1) : "—";
+                document.getElementById("reviewTotalCount").textContent = `${total} đánh giá`;
+
+                // Stars
+                const starsEl = document.getElementById("reviewAvgStars");
+                starsEl.innerHTML = [1,2,3,4,5].map(i =>
+                    `<i class="fa-${i <= Math.round(avg) ? 'solid' : 'regular'} fa-star"></i>`
+                ).join("");
+
+                // Bar
+                const counts = [5,4,3,2,1].map(s => reviews.filter(r => r.Rating === s).length);
+                document.getElementById("reviewBarList").innerHTML = [5,4,3,2,1].map((s, i) => `
+                    <div class="review-bar-row">
+                        <span class="star-num">${s}</span>
+                        <i class="fa-solid fa-star" style="color:#f4a61e;font-size:11px;flex-shrink:0"></i>
+                        <div class="review-bar-track">
+                            <div class="review-bar-fill" style="width:${total > 0 ? (counts[i]/total*100).toFixed(1) : 0}%"></div>
+                        </div>
+                        <span class="review-bar-count">${counts[i]}</span>
+                    </div>
+                `).join("");
+            }
+
+            function renderReviewList(reviews) {
+                const el = document.getElementById("reviewList");
+                const currentUser = JSON.parse(sessionStorage.getItem("user") || "null");
+                if (!reviews.length) {
+                    el.innerHTML = `<div style="text-align:center;padding:40px;color:#aaa;font-size:14px;grid-column:1/-1">
+                        <i class="fa-regular fa-comment-dots" style="font-size:36px;display:block;margin-bottom:12px;opacity:0.3"></i>
+                        Chưa có đánh giá nào. Hãy là người đầu tiên!
+                    </div>`;
+                    return;
+                }
+
+                el.innerHTML = reviews.map(r => {
+                    const stars = [1,2,3,4,5].map(i =>
+                        `<i class="fa-${i <= r.Rating ? 'solid' : 'regular'} fa-star${i > r.Rating ? ' empty' : ''}"></i>`
+                    ).join("");
+
+                    const date = new Date(r.CreatedAt).toLocaleDateString("vi-VN");
+                    const initial = (r.Username || r.CustomerName || "K").charAt(0).toUpperCase();
+
+                    const replyHTML = r.Reply ? `
+                        <div class="review-reply">
+                            <div class="reply-label">
+                                <i class="fa-solid fa-store"></i> ShopMU phản hồi
+                            </div>
+                            <div class="reply-text">${escHtml(r.Reply)}</div>
+                        </div>
+                    ` : "";
+                    const imageHTML = r.ImageUrl ? `
+                        <img class="review-attached-image" src="${escHtml(reviewImageSrc(r.ImageUrl))}" alt="Ảnh sản phẩm trong đánh giá">
+                    ` : "";
+                    const canEdit = currentUser && Number(currentUser.Id) === Number(r.UserId);
+                    const actionHTML = canEdit ? `
+                        <div class="review-card-actions">
+                            <button class="review-edit-btn" type="button" onclick="openEditReviewForm(${r.Id})">
+                                <i class="fa-solid fa-pen-to-square"></i> Sửa
+                            </button>
+                        </div>
+                    ` : "";
+
+                    return `
+                        <div class="review-card">
+                            <div class="review-card-header">
+                                <div class="review-avatar">${initial}</div>
+                                <div class="review-meta">
+                                    <div class="rname">${escHtml(r.Username || r.CustomerName || "Khách hàng")}</div>
+                                    <div class="rproduct">${escHtml(r.ProductName || "")}</div>
+                                </div>
+                                <div class="review-stars">${stars}</div>
+                            </div>
+                            <div class="review-content">${escHtml(r.Content)}</div>
+                            ${imageHTML}
+                            <div class="review-date"><i class="fa-regular fa-calendar" style="margin-right:4px"></i>${date}</div>
+                            ${replyHTML}
+                            ${actionHTML}
+                        </div>
+                    `;
+                }).join("");
+            }
+
+            function escHtml(s) {
+                return String(s || "")
+                    .replace(/&/g,"&amp;").replace(/</g,"&lt;")
+                    .replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+            }
+
+            function reviewImageSrc(url) {
+                return String(url || "").startsWith("/") ? `${REVIEW_API}${url}` : url;
+            }
+
+            // ---- Modal ----
+            function openReviewForm() {
+                const user = JSON.parse(sessionStorage.getItem("user"));
+                if (!user) {
+                    rToast("Vui lòng đăng nhập để viết đánh giá!", "error");
+                    setTimeout(() => window.location.href = "./dangnhap/dangnhap.html", 1500);
+                    return;
+                }
+
+                editingReview = null;
+                removeReviewImage = false;
+                document.getElementById("reviewModalTitle").textContent = "Viết đánh giá của bạn";
+                document.getElementById("reviewSubmitBtn").innerHTML = `<i class="fa-solid fa-paper-plane"></i> Gửi đánh giá`;
+                document.getElementById("reviewProductId").disabled = false;
+
+                // Load products vào select
+                fetch(`${REVIEW_API}/products/list`)
+                    .then(r => r.json())
+                    .then(list => {
+                        const sel = document.getElementById("reviewProductId");
+                        sel.innerHTML = `<option value="">-- Chọn sản phẩm --</option>` +
+                            list.map(p => `<option value="${p.Id}">${escHtml(p.Name)}</option>`).join("");
+                    });
+
+                selectedRating = 0;
+                updateStarPicker(0);
+                document.getElementById("reviewContent").value = "";
+                document.getElementById("reviewCharCount").textContent = "0";
+                clearReviewImage();
+                document.getElementById("reviewModal").classList.add("open");
+            }
+
+            function openEditReviewForm(reviewId) {
+                const user = JSON.parse(sessionStorage.getItem("user"));
+                if (!user) {
+                    rToast("Vui lòng đăng nhập để sửa đánh giá!", "error");
+                    return;
+                }
+
+                const review = allReviews.find(r => Number(r.Id) === Number(reviewId));
+                if (!review || Number(review.UserId) !== Number(user.Id)) {
+                    rToast("Không tìm thấy đánh giá của bạn!", "error");
+                    return;
+                }
+
+                editingReview = review;
+                removeReviewImage = false;
+                selectedRating = Number(review.Rating) || 0;
+
+                document.getElementById("reviewModalTitle").textContent = "Sửa đánh giá của bạn";
+                document.getElementById("reviewSubmitBtn").innerHTML = `<i class="fa-solid fa-floppy-disk"></i> Lưu thay đổi`;
+                updateStarPicker(selectedRating);
+                document.getElementById("reviewContent").value = review.Content || "";
+                document.getElementById("reviewCharCount").textContent = (review.Content || "").length;
+                clearReviewImage(false);
+
+                const currentProductSelect = document.getElementById("reviewProductId");
+                currentProductSelect.innerHTML = `<option value="${review.ProductId}">${escHtml(review.ProductName || "Sản phẩm đã đánh giá")}</option>`;
+                currentProductSelect.value = review.ProductId;
+                currentProductSelect.disabled = true;
+
+                fetch(`${REVIEW_API}/products/list`)
+                    .then(r => r.json())
+                    .then(list => {
+                        const sel = document.getElementById("reviewProductId");
+                        sel.innerHTML = list.map(p => `<option value="${p.Id}">${escHtml(p.Name)}</option>`).join("");
+                        sel.value = review.ProductId;
+                        sel.disabled = true;
+                    });
+
+                if (review.ImageUrl) {
+                    const preview = document.getElementById("reviewImagePreview");
+                    const previewImg = document.getElementById("reviewImagePreviewImg");
+                    previewImg.src = reviewImageSrc(review.ImageUrl);
+                    preview.style.display = "flex";
+                }
+
+                document.getElementById("reviewModal").classList.add("open");
+            }
+
+            function closeReviewForm() {
+                document.getElementById("reviewModal").classList.remove("open");
+            }
+
+            function handleReviewImageUpload() {
+                const input = document.getElementById("reviewImage");
+                const file = input.files && input.files[0];
+                if (!file) {
+                    clearReviewImage(false);
+                    return;
+                }
+
+                const allowedTypes = ["image/jpeg", "image/png", "image/webp"];
+                if (!allowedTypes.includes(file.type)) {
+                    rToast("Chỉ hỗ trợ ảnh JPG, PNG hoặc WEBP!", "error");
+                    clearReviewImage(false);
+                    return;
+                }
+
+                if (file.size > 5 * 1024 * 1024) {
+                    rToast("Ảnh không được vượt quá 5MB!", "error");
+                    clearReviewImage(false);
+                    return;
+                }
+
+                reviewImageFile = file;
+                removeReviewImage = false;
+                const preview = document.getElementById("reviewImagePreview");
+                const previewImg = document.getElementById("reviewImagePreviewImg");
+                previewImg.src = URL.createObjectURL(file);
+                preview.style.display = "flex";
+            }
+
+            function clearReviewImage(markRemoved = true) {
+                const input = document.getElementById("reviewImage");
+                const preview = document.getElementById("reviewImagePreview");
+                const previewImg = document.getElementById("reviewImagePreviewImg");
+                reviewImageFile = null;
+                if (editingReview && editingReview.ImageUrl && markRemoved) {
+                    removeReviewImage = true;
+                }
+                if (input) input.value = "";
+                if (previewImg) {
+                    if (previewImg.src && previewImg.src.startsWith("blob:")) URL.revokeObjectURL(previewImg.src);
+                    previewImg.src = "";
+                }
+                if (preview) preview.style.display = "none";
+            }
+
+            // Star picker
+            document.querySelectorAll("#starPicker i").forEach(star => {
+                star.addEventListener("click", function() {
+                    selectedRating = parseInt(this.dataset.val);
+                    updateStarPicker(selectedRating);
+                });
+                star.addEventListener("mouseover", function() {
+                    updateStarPicker(parseInt(this.dataset.val), true);
+                });
+            });
+
+            document.getElementById("starPicker").addEventListener("mouseleave", function() {
+                updateStarPicker(selectedRating);
+            });
+
+            function updateStarPicker(val, hover) {
+                const labels = ["", "Tệ", "Không hài lòng", "Bình thường", "Hài lòng", "Rất hài lòng"];
+                document.querySelectorAll("#starPicker i").forEach((s, i) => {
+                    s.className = i < val ? "fa-solid fa-star active" : "fa-regular fa-star";
+                });
+                if (!hover) {
+                    document.getElementById("starLabel").textContent = val > 0 ? labels[val] : "Chưa chọn";
+                }
+            }
+
+            // Char counter
+            document.getElementById("reviewContent").addEventListener("input", function() {
+                document.getElementById("reviewCharCount").textContent = this.value.length;
+            });
+            document.getElementById("reviewImage").addEventListener("change", handleReviewImageUpload);
+
+            // Submit
+            function submitReview() {
+                const user = JSON.parse(sessionStorage.getItem("user"));
+                const productId = document.getElementById("reviewProductId").value;
+                const content   = document.getElementById("reviewContent").value.trim();
+
+                if (!user) { rToast("Vui lòng đăng nhập để viết đánh giá!", "error"); return; }
+                if (!productId) { rToast("Vui lòng chọn sản phẩm!", "error"); return; }
+                if (!selectedRating) { rToast("Vui lòng chọn số sao!", "error"); return; }
+                if (!content) { rToast("Vui lòng nhập nội dung đánh giá!", "error"); return; }
+
+                const btn = document.querySelector(".review-submit-btn");
+                btn.disabled = true;
+                btn.innerHTML = `<span class="review-spinner"></span> ${editingReview ? "Đang lưu..." : "Đang gửi..."}`;
+
+                const endpoint = editingReview
+                    ? `${REVIEW_API}/reviews/${editingReview.Id}`
+                    : `${REVIEW_API}/reviews`;
+                const method = editingReview ? "PUT" : "POST";
+
+                const requestOptions = reviewImageFile
+                    ? (() => {
+                        const formData = new FormData();
+                        formData.append("userId", user.Id);
+                        formData.append("productId", parseInt(productId));
+                        formData.append("rating", selectedRating);
+                        formData.append("content", content);
+                        formData.append("reviewImage", reviewImageFile);
+                        if (editingReview) formData.append("removeImage", removeReviewImage);
+                        return { method, body: formData };
+                    })()
+                    : {
+                        method,
+                        headers: { "Content-Type": "application/json" },
+                        body: JSON.stringify({
+                            userId: user.Id,
+                            productId: parseInt(productId),
+                            rating: selectedRating,
+                            content,
+                            removeImage: editingReview ? removeReviewImage : false
+                        })
+                    };
+
+                fetch(endpoint, requestOptions)
+                .then(r => r.json())
+                .then(data => {
+                    btn.disabled = false;
+                    btn.innerHTML = editingReview
+                        ? `<i class="fa-solid fa-floppy-disk"></i> Lưu thay đổi`
+                        : `<i class="fa-solid fa-paper-plane"></i> Gửi đánh giá`;
+                    if (data.success) {
+                        clearReviewImage();
+                        closeReviewForm();
+                        rToast(editingReview ? "Đã cập nhật đánh giá!" : "Cảm ơn bạn đã đánh giá! 🎉", "success");
+                        editingReview = null;
+                        removeReviewImage = false;
+                        loadReviews();
+                    } else {
+                        rToast(data.message || "Có lỗi xảy ra!", "error");
+                    }
+                })
+                .catch(() => {
+                    btn.disabled = false;
+                    btn.innerHTML = editingReview
+                        ? `<i class="fa-solid fa-floppy-disk"></i> Lưu thay đổi`
+                        : `<i class="fa-solid fa-paper-plane"></i> Gửi đánh giá`;
+                    rToast("Lỗi kết nối server!", "error");
+                });
+            }
+
+            // Close modal on overlay click
+            document.getElementById("reviewModal").addEventListener("click", function(e) {
+                if (e.target === this) closeReviewForm();
+            });
+
+            function rToast(msg, type) {
+                const icon = type === "success" ? "fa-circle-check" : "fa-circle-xmark";
+                const div = document.createElement("div");
+                div.className = `r-toast ${type}`;
+                div.innerHTML = `<i class="fas ${icon}"></i> ${msg}`;
+                document.body.appendChild(div);
+                setTimeout(() => div.remove(), 3500);
+            }
+
+            // Load khi trang load xong
+            document.addEventListener("DOMContentLoaded", loadReviews);
+            </script>
+        </main>
+
+
+
+
+        <div class="policy-modal-overlay" data-policy-modal="return-policy" id="returnPolicyModal" aria-hidden="true">
+            <div class="policy-modal" role="dialog" aria-modal="true" aria-labelledby="returnPolicyTitle">
+                <div class="policy-modal-header">
+                    <div class="policy-modal-title">
+                        <i class="fa-solid fa-rotate-left"></i>
+                        <h3 id="returnPolicyTitle">CHÍNH SÁCH ĐỔI TRẢ</h3>
+                    </div>
+                    <button class="policy-modal-close" type="button" aria-label="Đóng" data-close-policy-modal>
+                        <i class="fa-solid fa-xmark"></i>
+                    </button>
+                </div>
+                <div class="policy-modal-body">
+                    <section class="policy-section">
+                        <h4 class="policy-section-title"><i class="fa-solid fa-check"></i>Điều kiện đổi trả</h4>
+                        <ul class="policy-list">
+                            <li class="policy-list-item"><i class="fa-solid fa-check"></i><span>Hàng lỗi do nhà sản xuất: đổi 100%.</span></li>
+                            <li class="policy-list-item"><i class="fa-solid fa-check"></i><span>Hàng đúng kích cỡ nhưng không vừa: đổi 1 lần.</span></li>
+                            <li class="policy-list-item"><i class="fa-solid fa-check"></i><span>Hàng còn tags, chưa giặt: đổi được.</span></li>
+                            <li class="policy-list-item"><i class="fa-solid fa-times"></i><span>Hàng đã sử dụng: không đổi được.</span></li>
+                        </ul>
+                    </section>
+                    <section class="policy-section">
+                        <h4 class="policy-section-title"><i class="fa-solid fa-calendar"></i>Thời gian xử lý</h4>
+                        <ul class="policy-list">
+                            <li class="policy-list-item"><i class="fa-solid fa-check"></i><span>Tiếp nhận đơn: trong 3 ngày.</span></li>
+                            <li class="policy-list-item"><i class="fa-solid fa-check"></i><span>Xác nhận kết quả: trong 7 ngày.</span></li>
+                        </ul>
+                    </section>
+                    <section class="policy-section">
+                        <h4 class="policy-section-title"><i class="fa-solid fa-receipt"></i>Yêu cầu hóa đơn</h4>
+                        <ul class="policy-list">
+                            <li class="policy-list-item"><i class="fa-solid fa-check"></i><span>Mang hóa đơn hoặc chứng thực mua hàng.</span></li>
+                            <li class="policy-list-item"><i class="fa-solid fa-check"></i><span>Sản phẩm phải còn nguyên bao bì.</span></li>
+                        </ul>
+                    </section>
+                </div>
+                <div class="policy-modal-footer">
+                    <button class="policy-action-btn" type="button" data-close-policy-modal>Đã Hiểu</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="policy-modal-overlay" data-policy-modal="shopping-guide" id="shoppingGuideModal" aria-hidden="true">
+            <div class="guide-modal" role="dialog" aria-modal="true" aria-labelledby="shoppingGuideTitle">
+                <div class="policy-modal-header">
+                    <div class="policy-modal-title">
+                        <i class="fa-solid fa-shopping-bag"></i>
+                        <h3 id="shoppingGuideTitle">HƯỚNG DẪN MUA HÀNG</h3>
+                    </div>
+                    <button class="policy-modal-close" type="button" aria-label="Đóng" data-close-policy-modal>
+                        <i class="fa-solid fa-xmark"></i>
+                    </button>
+                </div>
+                <div class="policy-modal-body">
+                    <div class="guide-step-list">
+                        <article class="guide-step">
+                            <span class="step-number">1</span>
+                            <div class="step-content">
+                                <h4><i class="fa-solid fa-search"></i>Duyệt Sản Phẩm</h4>
+                                <ul>
+                                    <li>Sử dụng mega menu hoặc category.</li>
+                                    <li>Lọc theo price/size.</li>
+                                    <li>Xem chi tiết &amp; review.</li>
+                                </ul>
+                            </div>
+                        </article>
+                        <article class="guide-step">
+                            <span class="step-number">2</span>
+                            <div class="step-content">
+                                <h4><i class="fa-solid fa-shopping-bag"></i>Thêm Vào Giỏ Hàng</h4>
+                                <ul>
+                                    <li>Click nút "Thêm Vào Giỏ".</li>
+                                    <li>Chọn kích cỡ/màu sắc.</li>
+                                    <li>Nhập số lượng.</li>
+                                </ul>
+                            </div>
+                        </article>
+                        <article class="guide-step">
+                            <span class="step-number">3</span>
+                            <div class="step-content">
+                                <h4><i class="fa-solid fa-credit-card"></i>Thanh Toán</h4>
+                                <ul>
+                                    <li>Vào giỏ hàng (Shopping Cart).</li>
+                                    <li>Kiểm tra địa chỉ giao hàng.</li>
+                                    <li>Chọn phương thức thanh toán.</li>
+                                </ul>
+                            </div>
+                        </article>
+                        <article class="guide-step">
+                            <span class="step-number">4</span>
+                            <div class="step-content">
+                                <h4><i class="fa-solid fa-check-circle"></i>Xác Nhận Đơn</h4>
+                                <ul>
+                                    <li>Nhân viên sẽ xác nhận trong 24h.</li>
+                                    <li>Bạn sẽ nhận email/SMS.</li>
+                                </ul>
+                            </div>
+                        </article>
+                        <article class="guide-step">
+                            <span class="step-number">5</span>
+                            <div class="step-content">
+                                <h4><i class="fa-solid fa-truck"></i>Giao Hàng</h4>
+                                <ul>
+                                    <li>Theo dõi trạng thái đơn hàng.</li>
+                                    <li>Nhận hàng &amp; kiểm tra chất lượng.</li>
+                                </ul>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+                <div class="policy-modal-footer">
+                    <button class="policy-action-btn" type="button" data-close-policy-modal>Hoàn tất</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="policy-modal-overlay" data-policy-modal="faq" id="faqModal" aria-hidden="true">
+            <div class="faq-modal" role="dialog" aria-modal="true" aria-labelledby="faqTitle">
+                <div class="policy-modal-header">
+                    <div class="policy-modal-title">
+                        <i class="fa-solid fa-question-circle"></i>
+                        <h3 id="faqTitle">CÂU HỎI THƯỜNG GẶP</h3>
+                    </div>
+                    <button class="policy-modal-close" type="button" aria-label="Đóng" data-close-policy-modal>
+                        <i class="fa-solid fa-xmark"></i>
+                    </button>
+                </div>
+                <div class="policy-modal-body">
+                    <div class="faq-item">
+                        <div class="faq-question">Bạn giao hàng đi đâu?<i class="fa-solid fa-chevron-down"></i></div>
+                        <div class="faq-answer">Chúng tôi giao hàng toàn Việt Nam + quốc tế (giá riêng).</div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">Phí giao hàng là bao nhiêu?<i class="fa-solid fa-chevron-down"></i></div>
+                        <div class="faq-answer">Miễn phí cho đơn từ 500k. Dưới 500k: 30k-50k tùy khu vực.</div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">Làm sao kiểm tra kích cỡ?<i class="fa-solid fa-chevron-down"></i></div>
+                        <div class="faq-answer">Xem size chart chi tiết trong mỗi sản phẩm. Liên hệ admin nếu chưa rõ.</div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">Sản phẩm có hàng không?<i class="fa-solid fa-chevron-down"></i></div>
+                        <div class="faq-answer">Xem status "Còn hàng" trên trang sản phẩm. Out of stock sẽ bị vô hiệu hóa.</div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">Tôi muốn hủy đơn?<i class="fa-solid fa-chevron-down"></i></div>
+                        <div class="faq-answer">Hủy trong 2 giờ tính từ lúc đặt (miễn phí). Sau đó sẽ bị mất phí 5%.</div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">Làm sao nhận hóa đơn?<i class="fa-solid fa-chevron-down"></i></div>
+                        <div class="faq-answer">Chọn tùy chọn "Cần hóa đơn" khi thanh toán.</div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">Bạn nhận thanh toán nào?<i class="fa-solid fa-chevron-down"></i></div>
+                        <div class="faq-answer">Chuyển khoản, COD, Momo, ZaloPay.</div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">Bao lâu nhận được hàng?<i class="fa-solid fa-chevron-down"></i></div>
+                        <div class="faq-answer">2-5 ngày tùy vùng. Nhanh hơn khi chọn giao hàng nhanh (+30k).</div>
+                    </div>
+                </div>
+                <div class="policy-modal-footer">
+                    <button class="policy-action-btn" type="button" data-close-policy-modal>Thoát</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="policy-modal-overlay" data-policy-modal="privacy" id="privacyModal" aria-hidden="true">
+            <div class="privacy-modal" role="dialog" aria-modal="true" aria-labelledby="privacyTitle">
+                <div class="policy-modal-header">
+                    <div class="policy-modal-title">
+                        <i class="fa-solid fa-shield-halved"></i>
+                        <h3 id="privacyTitle">CHÍNH SÁCH BẢO MẬT</h3>
+                    </div>
+                    <button class="policy-modal-close" type="button" aria-label="Đóng" data-close-policy-modal>
+                        <i class="fa-solid fa-xmark"></i>
+                    </button>
+                </div>
+                <div class="policy-modal-body">
+                    <section class="privacy-section">
+                        <h4 class="privacy-title">1. Giới Thiệu</h4>
+                        <p class="privacy-text">Cam kết bảo vệ thông tin cá nhân khách hàng và tuân thủ pháp luật Việt Nam.</p>
+                    </section>
+                    <section class="privacy-section">
+                        <h4 class="privacy-title">2. Thông Tin Chúng Tôi Thu Thập</h4>
+                        <ul class="privacy-list">
+                            <li>Tên, điện thoại, email, địa chỉ.</li>
+                            <li>Lịch sử mua hàng.</li>
+                            <li>Cookies (analytics, tracking).</li>
+                            <li>Browser/Device info.</li>
+                        </ul>
+                    </section>
+                    <section class="privacy-section">
+                        <h4 class="privacy-title">3. Cách Chúng Tôi Sử Dụng Thông Tin</h4>
+                        <ul class="privacy-list">
+                            <li>Xử lý đơn hàng &amp; giao hàng.</li>
+                            <li>Marketing/Promotion (nếu đồng ý).</li>
+                            <li>Phân tích, cải thiện dịch vụ.</li>
+                            <li>Hỗ trợ khách hàng.</li>
+                        </ul>
+                    </section>
+                    <section class="privacy-section">
+                        <h4 class="privacy-title">4. Bảo Vệ Thông Tin</h4>
+                        <ul class="privacy-list">
+                            <li>SSL encryption cho thanh toán.</li>
+                            <li>Mật khẩu được hash (bcrypt).</li>
+                            <li>Chỉ nhân viên cần thiết mới access.</li>
+                        </ul>
+                    </section>
+                    <section class="privacy-section">
+                        <h4 class="privacy-title">5. Quyền Của Bạn</h4>
+                        <ul class="privacy-list">
+                            <li>Yêu cầu xem dữ liệu.</li>
+                            <li>Yêu cầu xóa tài khoản.</li>
+                            <li>Hủy subscription.</li>
+                            <li>Liên hệ: support@shop.com.</li>
+                        </ul>
+                    </section>
+                </div>
+                <div class="policy-modal-footer">
+                    <label class="privacy-footer-checkbox" for="privacyAgreeCheckbox">
+                        <input type="checkbox" id="privacyAgreeCheckbox">
+                        <span>Tôi đã đọc và đồng ý</span>
+                    </label>
+                    <button class="policy-action-btn" type="button" id="privacyAgreeButton" data-close-policy-modal disabled>Đồng ý</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="policy-modal-overlay" data-policy-modal="terms" id="termsModal" aria-hidden="true">
+            <div class="terms-modal" role="dialog" aria-modal="true" aria-labelledby="termsTitle">
+                <div class="policy-modal-header">
+                    <div class="policy-modal-title">
+                        <i class="fa-solid fa-file-contract"></i>
+                        <h3 id="termsTitle">ĐIỀU KHOẢN SỬ DỤNG</h3>
+                    </div>
+                    <button class="policy-modal-close" type="button" aria-label="Đóng" data-close-policy-modal>
+                        <i class="fa-solid fa-xmark"></i>
+                    </button>
+                </div>
+                <div class="policy-modal-body">
+                    <section class="terms-section">
+                        <h4 class="terms-title"><strong>1.</strong> Quy Định Chung</h4>
+                        <ul class="terms-list">
+                            <li><em>•</em> Người dùng phải từ 18 tuổi.</li>
+                            <li><em>•</em> Có trách nhiệm bảo vệ tài khoản.</li>
+                            <li><em>•</em> Không được sử dụng cho mục đích bất hợp pháp.</li>
+                        </ul>
+                    </section>
+                    <section class="terms-section">
+                        <h4 class="terms-title"><strong>2.</strong> Tài Khoản &amp; Đăng Nhập</h4>
+                        <ul class="terms-list">
+                            <li><em>•</em> Mật khẩu phải từ 8 ký tự.</li>
+                            <li><em>•</em> Cấm chia sẻ tài khoản.</li>
+                            <li><em>•</em> Chịu trách nhiệm mọi hoạt động trong tài khoản.</li>
+                        </ul>
+                    </section>
+                    <section class="terms-section">
+                        <h4 class="terms-title"><strong>3.</strong> Hành Vi Bị Cấm</h4>
+                        <ul class="terms-list">
+                            <li><em>•</em> Spam, harassment, phát tán virus.</li>
+                            <li><em>•</em> Giả mạo, lừa đảo.</li>
+                            <li><em>•</em> Scraping, bot automation.</li>
+                            <li><em>•</em> Phá hoại website.</li>
+                        </ul>
+                    </section>
+                    <section class="terms-section">
+                        <h4 class="terms-title"><strong>4.</strong> Chính Sách Đánh Giá &amp; Review</h4>
+                        <ul class="terms-list">
+                            <li><em>•</em> Review phải trung thực, không spam.</li>
+                            <li><em>•</em> Không được post NSFW content.</li>
+                            <li><em>•</em> Violate → Xóa review + cảnh báo.</li>
+                            <li><em>•</em> Nhiều lần → Ban khỏi review.</li>
+                        </ul>
+                    </section>
+                    <section class="terms-section">
+                        <h4 class="terms-title"><strong>5.</strong> Trách Nhiệm Pháp Lý</h4>
+                        <ul class="terms-list">
+                            <li><em>•</em> Shop không chịu trách nhiệm lỗi kỹ thuật.</li>
+                            <li><em>•</em> Dữ liệu có thể bị xóa (backup).</li>
+                            <li><em>•</em> Giữ quyền từ chối dịch vụ.</li>
+                        </ul>
+                    </section>
+                    <section class="terms-section">
+                        <h4 class="terms-title"><strong>6.</strong> Thay Đổi Điều Khoản</h4>
+                        <p class="terms-text">Có quyền cập nhật điều khoản bất cứ lúc nào. Tiếp tục sử dụng = đồng ý điều khoản mới.</p>
+                        <div class="terms-highlight">Vui lòng đọc kỹ điều khoản trước khi tiếp tục sử dụng dịch vụ.</div>
+                    </section>
+                </div>
+                <div class="policy-modal-footer">
+                    <button class="policy-action-btn" type="button" data-close-policy-modal>Đồng ý</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- footer -->
+        <footer class="footer">
+            <div class="footer-container">
+                <div class="footer-columns">
+                    <div class="footer-column-header">
+                        <h2>VỀ CHÚNG TÔI</h2>
+                    </div>
+                    <div class="column-content">
+                        <p>Chuyên cung cấp các sản phẩm thể thao chính hãng với chất lượng hàng đầu. Cam kết 100% sản phẩm authentic.</p>
+                        <div class="media-icon-container">
+                            <a href="#" class="media-icon"><i class="fa-brands fa-facebook" style="margin-top: 10px;"></i></a>
+                            <a href="#" class="media-icon"><i class="fa-brands fa-shopify" style="margin-top: 10px;"></i></a>
+                            <a href="#" class="media-icon"><i class="fa-brands fa-square-twitter" style="margin-top: 10px;"></i></a>
+                            <a href="#" class="media-icon"><i class="fa-brands fa-instagram" style="margin-top: 10px;"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-columns">
+                    <div class="footer-column-header">
+                        <h2>DANH MỤC</h2>
+                    </div>
+                    <div class="column-content">
+                        <ul>
+                    <li><a href="#" onclick="openModal('return-policy'); return false;">Chính Sách Đổi Trả</a></li>
+                    <li><a href="#" onclick="openModal('shopping-guide'); return false;">Hướng Dẫn Mua Hàng</a></li>
+                    <li><a href="#" onclick="openModal('faq'); return false;">Câu Hỏi Thường Gặp</a></li>
+                    <li><a href="#" onclick="openModal('privacy'); return false;">Chính Sách Bảo Mật</a></li>
+                    <li><a href="#" onclick="openModal('terms'); return false;">Điều Khoản Sử Dụng</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="footer-columns">
+                    <div class="footer-column-header">
+                        <h2>LIÊN HỆ</h2>
+                    </div>
+                    <div class="column-content">
+                        <ul>
+                            <li><i class="connect-icon fas fa-map-marker-alt"></i> Học Viện Kỹ quân sự, Hà Nội</li>
+                            <li><i class="connect-icon fas fa-phone"></i> 123 456 789 (8:00 - 18:00)</li>
+                            <li><i class="connect-icon fas fa-envelope"></i> watermangamer593@gmail.com</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </footer>
+    </div>
+    <script src="search.js"></script>
+<script src="index.js"></script>
+<script src="modals.js"></script>
+<script>
+    // Khởi tạo thanh tìm kiếm sau khi trang đã load
+    document.addEventListener("DOMContentLoaded", function() {
+        if (typeof initSearch === "function") {
+            initSearch("");
+        }
+    });
+</script>
+
+</body>
+</html>
